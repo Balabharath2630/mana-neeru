@@ -275,3 +275,31 @@ Each implementation milestone will be:
 5. Pushed to GitHub.
 
 The project will be developed incrementally with a focus on maintainability, security and understanding the underlying engineering concepts.
+### Future Architecture Evolution
+
+Version 1 will use a Modular Monolithic Architecture.
+
+The backend modules will maintain clear boundaries and separation
+of responsibilities to support potential future migration to
+Microservices.
+
+When business requirements and operational needs justify it,
+individual modules may be extracted into independently deployable
+Spring Boot services.
+
+Possible future services:
+
+- Authentication Service
+- User Service
+- Complaint Service
+- Plumber Service
+- Approval Service
+- Notification Service
+
+The migration will be incremental rather than a complete rewrite.
+
+Microservices will introduce independent deployment, service
+communication and data ownership where appropriate.
+
+This evolution is planned for future versions and is not part
+of Version 1.
